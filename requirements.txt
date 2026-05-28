@@ -1,0 +1,2 @@
+# Legacy Python requirements are no longer used.
+# Run START_PROJECT.bat to start the Node + React app.

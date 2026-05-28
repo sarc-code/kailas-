@@ -1,0 +1,28 @@
+{
+  "name": "attendance",
+  "version": "1.0.0",
+  "description": "Modern attendance management system with browser face recognition.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"vite --host 127.0.0.1 --port 5173\" \"node server.js\"",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "@vitejs/plugin-react": "^6.0.2",
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "face-api.js": "^0.22.2",
+    "firebase-admin": "^13.10.0",
+    "lucide-react": "^1.16.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "vite": "^8.0.14"
+  }
+}

@@ -1,0 +1,3 @@
+◇ injected env (8) from .env // tip: ⌘ enable debugging { debug: true }
+Attendance Manager running at http://127.0.0.1:5178
+Firebase service account missing: C:\Users\sspaw\OneDrive\Desktop\attendance\firebase-service-account.json
